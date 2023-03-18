@@ -7,15 +7,15 @@
 * You can send your location by pressing the gps button before image button. 
 
 ## Keyboard shortcuts
-* Options panel [Alt+o]
-* Quick settings [Alt+s]
-* Stickers [Alt+i]
-* Attachments [Alt+a]
-* Choose files [Alt+f]
-* Choose photos [Alt+p]
-* Choose music [Alt+m]
-* Close menu [ESC]
-* Themes [Alt+t]
+* Options panel `Alt+o`
+* Quick settings `Alt+s`
+* Stickers `Alt+i`
+* Attachments `Alt+a`
+* Choose files `Alt+f`
+* Choose photos `Alt+p`
+* Choose music `Alt+m`
+* Close menu `ESC`
+* Themes `Alt+t`
 
 You can drag and drop files or images. You can directly paste files to send afterwards.
 
